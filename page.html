@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The World Today — 29 November 2026</title>
+<style>
+  @page { size: 1024px 1024px; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1024px; height: 1024px; }
+  body {
+    background: #f6f2e9;
+    color: #15120d;
+    font-family: Georgia, "Times New Roman", serif;
+    padding: 20px 38px 14px;
+    position: relative;
+    overflow: hidden;
+    display: flex; flex-direction: column;
+  }
+  body::after {
+    content: "";
+    position: absolute; inset: 0;
+    background-image: radial-gradient(rgba(80,60,30,.055) 1px, transparent 1px);
+    background-size: 3px 3px;
+    pointer-events: none;
+  }
+  .sans { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; }
+
+  /* ---------- masthead ---------- */
+  .topline {
+    display: flex; justify-content: space-between; align-items: baseline;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 10.5px; letter-spacing: .18em; text-transform: uppercase;
+    color: #6d6455; border-bottom: 1px solid #c9c0ae; padding-bottom: 6px;
+  }
+  .topline b { color: #8c1c13; font-weight: 700; letter-spacing: .22em; }
+  .topline .date { font-size: 13px; font-weight: 700; letter-spacing: .13em; color: #15120d; }
+  .masthead {
+    text-align: center;
+    padding: 7px 0 5px;
+    border-bottom: 4px double #15120d;
+  }
+  .masthead h1 {
+    font-size: 66px; line-height: .92; letter-spacing: .01em;
+    font-weight: 700; font-family: Georgia, "Times New Roman", serif;
+  }
+  .masthead .sub {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 11.5px; letter-spacing: .24em; text-transform: uppercase;
+    color: #4a4336; margin-top: 6px;
+  }
+  .masthead .sub b { color: #8c1c13; font-weight: 700; }
+  .dateline {
+    display: flex; justify-content: space-between; align-items: center;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 10px; letter-spacing: .16em; text-transform: uppercase;
+    color: #3d372c; padding: 7px 2px 8px; border-bottom: 1px solid #15120d;
+  }
+  .dateline .mid { color: #8c1c13; font-weight: 700; }
+
+  /* ---------- lead ---------- */
+  .lead { display: grid; grid-template-columns: 1fr 348px; gap: 22px; padding: 11px 0 10px; border-bottom: 1px solid #15120d; }
+  .kicker {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 10px; font-weight: 700; letter-spacing: .22em; text-transform: uppercase;
+    color: #8c1c13; display: inline-block; border-bottom: 2px solid #8c1c13; padding-bottom: 3px; margin-bottom: 8px;
+  }
+  .lead h2 { font-size: 41px; line-height: 1.02; letter-spacing: -.014em; font-weight: 700; }
+  .lead .deck { font-size: 16px; line-height: 1.32; color: #332d23; margin-top: 9px; max-width: 585px; }
+  .byline { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 9.5px; letter-spacing: .14em; text-transform: uppercase; color: #6d6455; margin-top: 9px; }
+
+  /* seat bar */
+  .seatbar { margin-top: 20px; }
+  .seatbar .track { position: relative; height: 30px; display: flex; border: 1px solid #15120d; }
+  .seatbar .seg { height: 100%; }
+  .seatbar .s1 { background: #1f4a6b; }
+  .seatbar .s2 { background: #b08c2e; }
+  .seatbar .s3 { background: #8c1c13; }
+  .seatbar .s4 { background: #d8d1c1; }
+  .seatbar .rule { position: absolute; top: -5px; bottom: -5px; width: 0; border-left: 2px dashed #15120d; }
+  .seatbar .rule span { position: absolute; top: -13px; left: 4px; white-space: nowrap; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 8px; letter-spacing: .14em; text-transform: uppercase; color: #15120d; }
+  .seatbar .legend { display: flex; gap: 14px; margin-top: 6px; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 8.6px; letter-spacing: .1em; text-transform: uppercase; color: #4a4336; }
+  .seatbar .legend i { display: inline-block; width: 8px; height: 8px; margin-right: 5px; vertical-align: baseline; }
+  .seatbar .legend b { color: #15120d; }
+
+  .rail { display: flex; flex-direction: column; gap: 10px; }
+  .panel {
+    background: #17130d; color: #f6f2e9; padding: 13px 16px 12px;
+    border: 1px solid #17130d;
+  }
+  .panel-kicker {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 8.6px; font-weight: 700; letter-spacing: .22em; text-transform: uppercase; color: #e0a99a;
+  }
+  .panel-row { display: flex; align-items: flex-end; gap: 14px; margin-top: 7px; }
+  .panel-fig b { display: block; font-size: 56px; line-height: .85; letter-spacing: -.03em; }
+  .panel-fig span { display: block; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 9px; letter-spacing: .2em; text-transform: uppercase; color: #cfc4ae; margin-top: 5px; }
+  .panel-div { width: 1px; height: 48px; background: #4a4032; margin-bottom: 4px; }
+  .panel-note { font-size: 11px; line-height: 1.4; color: #ded4c1; margin-top: 9px; border-top: 1px solid #3a3125; padding-top: 7px; }
+  .rail .item { border-top: 2px solid #15120d; padding-top: 6px; }
+  .rail .item:first-of-type { border-top: 0; padding-top: 0; }
+  .rail h3 { font-size: 19px; line-height: 1.12; font-weight: 700; margin-top: 4px; }
+  .rail p { font-size: 12px; line-height: 1.36; color: #3a342a; margin-top: 4px; }
+  .rail .src { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 8.4px; letter-spacing: .14em; text-transform: uppercase; color: #7a7160; margin-top: 4px; }
+
+  /* ---------- middle briefs ---------- */
+  .briefs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; border-bottom: 1px solid #15120d; }
+  .brief { padding: 9px 15px 10px; border-left: 1px solid #c9c0ae; }
+  .brief:first-child { border-left: 0; padding-left: 0; }
+  .brief:last-child { padding-right: 0; }
+  .brief h3 { font-size: 18.5px; line-height: 1.13; font-weight: 700; margin-top: 5px; }
+  .brief p { font-size: 12px; line-height: 1.38; color: #3a342a; margin-top: 5px; }
+  .brief .src { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 8.3px; letter-spacing: .14em; text-transform: uppercase; color: #7a7160; margin-top: 5px; }
+
+  /* ---------- numbers ---------- */
+  .numbers { display: grid; grid-template-columns: 200px 1fr; gap: 18px; padding: 9px 0 9px; border-bottom: 4px double #15120d; }
+  .numbers .label {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 9.5px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: #8c1c13;
+  }
+  .numbers .label span { display: block; font-size: 23px; line-height: 1.05; color: #15120d; margin-top: 5px; font-family: Georgia, serif; font-weight: 700; text-transform: none; letter-spacing: 0; }
+  .stats { display: grid; grid-template-columns: repeat(5, 1fr); gap: 9px; }
+  .stat { border-left: 1px solid #c9c0ae; padding-left: 9px; }
+  .stat:first-child { border-left: 0; padding-left: 0; }
+  .stat b { display: block; font-size: 26px; line-height: 1; letter-spacing: -.02em; }
+  .stat span { display: block; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 8.3px; line-height: 1.3; letter-spacing: .09em; text-transform: uppercase; color: #5b5344; margin-top: 4px; }
+
+  /* ---------- bottom ---------- */
+  .bottom { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; padding-top: 9px; }
+  .bottom .item { padding: 0 13px; border-left: 1px solid #c9c0ae; }
+  .bottom .item:first-child { border-left: 0; padding-left: 0; }
+  .bottom .item:last-child { padding-right: 0; }
+  .bottom h3 { font-size: 16px; line-height: 1.14; font-weight: 700; margin-top: 4px; }
+  .bottom p { font-size: 11px; line-height: 1.36; color: #3a342a; margin-top: 4px; }
+  .bottom .src { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 8px; letter-spacing: .12em; text-transform: uppercase; color: #7a7160; margin-top: 4px; }
+
+  .also {
+    margin-top: auto;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 9.2px; line-height: 1.3; letter-spacing: .04em; color: #4a4336;
+    border-top: 1px solid #c9c0ae; padding-top: 7px;
+  }
+  .also b { color: #8c1c13; letter-spacing: .18em; text-transform: uppercase; font-size: 8.8px; }
+
+  footer {
+    display: flex; justify-content: space-between; align-items: baseline;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 8.2px; letter-spacing: .1em; text-transform: uppercase; color: #6d6455;
+    padding-top: 7px;
+  }
+</style>
+</head>
+<body>
+
+  <div class="topline">
+    <span><b>Late edition</b> &nbsp;·&nbsp; One page, the whole day</span>
+    <span class="date">Sunday, 29 November 2026</span>
+  </div>
+
+  <div class="masthead">
+    <h1>The World Today</h1>
+    <div class="sub">Sunday, <b>29 November 2026</b> &nbsp;·&nbsp; everything that mattered, on a single page</div>
+  </div>
+
+  <div class="dateline">
+    <span>Vol. I &nbsp;·&nbsp; No. 333</span>
+    <span class="mid">Europe &nbsp;·&nbsp; Middle East &nbsp;·&nbsp; Asia &nbsp;·&nbsp; Africa &nbsp;·&nbsp; Climate &nbsp;·&nbsp; Sport</span>
+    <span>Compiled 23:59 UTC</span>
+  </div>
+
+  <section class="lead">
+    <div>
+      <span class="kicker">Spain</span>
+      <h2>Spain turns right as PP and Vox win a majority</h2>
+      <p class="deck">Alberto Núñez Feijóo's People's Party took 134 seats and the far-right Vox 52 — a 186-seat bloc that ends Pedro Sánchez's eight years. Turnout rose to 73.8%, up seven points on 2023.</p>
+      <div class="seatbar">
+        <div class="track">
+          <div class="seg s1" style="width:38.29%"></div>
+          <div class="seg s2" style="width:33.14%"></div>
+          <div class="seg s3" style="width:14.86%"></div>
+          <div class="seg s4" style="width:13.71%"></div>
+          <div class="rule" style="left:50.29%"><span>176 to govern</span></div>
+        </div>
+        <div class="legend">
+          <span><i style="background:#1f4a6b"></i><b>PP</b> 134</span>
+          <span><i style="background:#b08c2e"></i><b>PSOE</b> 116</span>
+          <span><i style="background:#8c1c13"></i><b>Vox</b> 52</span>
+          <span><i style="background:#d8d1c1"></i><b>Others</b> 48</span>
+          <span style="margin-left:auto;color:#7a7160">350 seats</span>
+        </div>
+      </div>
+      <div class="byline">El País &nbsp;·&nbsp; Reuters &nbsp;·&nbsp; Madrid</div>
+    </div>
+    <div class="rail">
+      <div class="panel">
+        <div class="panel-kicker">Congress of Deputies · 350 seats</div>
+        <div class="panel-row">
+          <div class="panel-fig"><b>134</b><span>PP seats</span></div>
+          <div class="panel-div"></div>
+          <div class="panel-fig"><b>52</b><span>Vox seats</span></div>
+        </div>
+        <div class="panel-note">Together 186 of 350, ten above the majority line. Vox is set to enter a Spanish government for the first time since the Franco era.</div>
+      </div>
+      <div class="item">
+        <span class="kicker" style="margin-bottom:4px">Ukraine</span>
+        <h3>Zelensky offers a ceasefire at the front line</h3>
+        <p>Russia's overnight strikes killed two and wounded five. Germany warned the war could spread to the Baltic; Estonia plans to shut three crossings with Russia.</p>
+        <div class="src">The Guardian &nbsp;·&nbsp; Anadolu</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="briefs">
+    <div class="brief">
+      <span class="kicker" style="margin-bottom:4px">Gaza</span>
+      <h3>Israel approves a pilot deployment of a stabilisation force</h3>
+      <p>The decision came as an Israeli strike killed two staff of Doctors Without Borders, the charity said.</p>
+      <div class="src">Le Monde &nbsp;·&nbsp; The Washington Post</div>
+    </div>
+    <div class="brief">
+      <span class="kicker" style="margin-bottom:4px">Pakistan</span>
+      <h3>Karachi building collapse kills at least 11</h3>
+      <p>A six-storey block crumbled; rescue crews searched the rubble through the day.</p>
+      <div class="src">The Economic Times</div>
+    </div>
+    <div class="brief">
+      <span class="kicker" style="margin-bottom:4px">Myanmar</span>
+      <h3>Airstrikes on a wedding kill at least 30</h3>
+      <p>The military hit a wedding venue and other sites, The Irrawaddy reported, as the ICJ weighed a genocide case.</p>
+      <div class="src">The Irrawaddy</div>
+    </div>
+  </section>
+
+  <section class="numbers">
+    <div class="label">The day in numbers<span>One Sunday, counted.</span></div>
+    <div class="stats">
+      <div class="stat"><b>134</b><span>PP seats won</span></div>
+      <div class="stat"><b>52</b><span>Vox seats, up 19</span></div>
+      <div class="stat"><b>73.8%</b><span>Spanish turnout</span></div>
+      <div class="stat"><b>11</b><span>Dead in Karachi</span></div>
+      <div class="stat"><b>30</b><span>Killed in Myanmar</span></div>
+    </div>
+  </section>
+
+  <section class="bottom">
+    <div class="item">
+      <span class="kicker" style="margin-bottom:3px">DR Congo</span>
+      <h3>Congo to halt cobalt exports from Monday</h3>
+      <p>The DRC will suspend cobalt shipments from Monday, after copper exports topped a million tonnes in a quarter for the first time.</p>
+      <div class="src">Reuters &nbsp;·&nbsp; Benzinga</div>
+    </div>
+    <div class="item">
+      <span class="kicker" style="margin-bottom:3px">China · North Korea</span>
+      <h3>Kim Jong Un to make a state visit to Beijing</h3>
+      <p>Xi Jinping will host the North Korean leader as ties deepen, with speculation growing over a Trump meeting.</p>
+      <div class="src">Reuters &nbsp;·&nbsp; The New York Times</div>
+    </div>
+    <div class="item">
+      <span class="kicker" style="margin-bottom:3px">Climate</span>
+      <h3>COP31 falls short for Pacific nations</h3>
+      <p>The Antalya summit left island states without the finance deal they sought; Fiji and others called the outcome a setback.</p>
+      <div class="src">FBC News &nbsp;·&nbsp; Post Courier</div>
+    </div>
+    <div class="item">
+      <span class="kicker" style="margin-bottom:3px">Sport</span>
+      <h3>Antonelli wins the Qatar Grand Prix</h3>
+      <p>Debris and a missing virtual safety car damaged George Russell's car. Maria Wophill became World Athletics' first Nigerian woman of the year.</p>
+      <div class="src">ESPN &nbsp;·&nbsp; Formula 1 &nbsp;·&nbsp; Blueprint</div>
+    </div>
+  </section>
+
+  <div class="also"><b>Also on the day</b> &nbsp; Swiss voters weigh easing arms exports · Gagauzia holds a runoff · Spain beat Britain in the Davis Cup · Pakistan sends troops to Saudi Arabia after Houthi attacks</div>
+
+  <footer>
+    <span>Compiled from El País · Reuters · AP · The Guardian · The Washington Post · Le Monde</span>
+    <span>The World Today &nbsp;·&nbsp; 29 November 2026</span>
+  </footer>
+
+</body>
+</html>

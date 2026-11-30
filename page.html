@@ -59,14 +59,12 @@
         font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
         font-size: 6.2px; letter-spacing: .06em; text-transform: uppercase; color: #4a4336; }
 
-  .mapbox { position: relative; background: #ffffff; padding: 3px; border: 1px solid #cfc5b0; }
-  .mapbox img { filter: contrast(1.12) brightness(1.02); }
+  .mapbox { position: relative; background: #f1ecdf; }
+  .mapbox img { filter: contrast(1.06); }
   .mapbox img { display: block; width: 100%; }
   .mapbox .pin { position: absolute; transform: translate(-50%, -50%); width: 12px; height: 12px; border-radius: 50%;
-                 background: #f8f4eb; color: #9c1a12; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-                 font-size: 7.6px; font-weight: 700; line-height: 12px; text-align: center; border: 1.4px solid #9c1a12; }
-  .mapbox .dot { position: absolute; transform: translate(-50%, -50%); width: 6px; height: 6px; border-radius: 50%;
-                 background: #6c6353; border: 1px solid #f8f4eb; }
+                 background: #9c1a12; color: #fff; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+                 font-size: 7.2px; font-weight: 700; line-height: 12px; text-align: center; border: 1.5px solid #f8f4eb; }
   .mapcap { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 5.9px; letter-spacing: .09em;
             text-transform: uppercase; color: #6c6353; line-height: 1.5; margin-top: 2px; }
 
@@ -74,11 +72,8 @@
           border-bottom: 2px solid #14110c; }
   .card { padding: 7px 9px 4px; border-left: 1px dotted #b0a794; overflow: hidden; display: flex; flex-direction: column; }
   .card:nth-child(5n+1) { border-left: 0; padding-left: 0; }
-  .num { display: inline-block; width: 12px; height: 12px; line-height: 12px; text-align: center;
-         background: #9c1a12; color: #f8f4eb; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-         font-size: 7px; font-weight: 700; margin-right: 4px; vertical-align: 1px; }
-  .meta { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 6px; letter-spacing: .09em;
-          text-transform: uppercase; color: #6c6353; line-height: 1.5; white-space: nowrap; }
+  .meta { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 6.1px; letter-spacing: .1em;
+          text-transform: uppercase; color: #6c6353; line-height: 1.5; }
   .meta .t { color: #8d8471; }
   .b { display: inline-block; padding: 0 3px; margin-right: 2px; font-weight: 700; letter-spacing: .12em;
        color: #f8f4eb; background: #14110c; }
@@ -167,91 +162,91 @@
     </div>
     <div class="mapbox">
       <img src="world.png" alt="world map">
-      <span class="pin" style="left:62.4%;top:41.4%">1</span>
-      <span class="pin" style="left:56.6%;top:29.7%">2</span>
-      <span class="pin" style="left:49.2%;top:29.4%">3</span>
-      <span class="pin" style="left:56.3%;top:38.1%">4</span>
-      <span class="pin" style="left:65.1%;top:40.0%">5</span>
-      <span class="pin" style="left:54.6%;top:47.2%">6</span>
-      <span class="pin" style="left:76.2%;top:33.2%">7</span>
-      <span class="pin" style="left:52.5%;top:36.8%">8</span>
-      <span class="pin" style="left:26.3%;top:39.3%">9</span>
-      <span class="pin" style="left:50.9%;top:32.7%">10</span>
-      <span class="dot" style="left:46.7%;top:31.3%"></span>
-      <span class="dot" style="left:53.8%;top:23.8%"></span>
-      <span class="dot" style="left:71.0%;top:41.6%"></span>
-      <span class="dot" style="left:52.3%;top:55.0%"></span>
-      <span class="dot" style="left:24.4%;top:50.8%"></span>
-      <div class="mapcap">Where it happened · numbers match the stories below · plain dots: Madrid, Tallinn, Sagaing, Kinshasa, Quito</div>
+      <span class="pin" style="left:46.3%;top:38.3%">1</span>
+      <span class="pin" style="left:58.7%;top:40.1%">2</span>
+      <span class="pin" style="left:53.0%;top:28.6%">3</span>
+      <span class="pin" style="left:48.0%;top:34.6%">4</span>
+      <span class="pin" style="left:55.0%;top:42.9%">5</span>
+      <span class="pin" style="left:60.0%;top:45.4%">6</span>
+      <span class="pin" style="left:63.8%;top:43.9%">7</span>
+      <span class="pin" style="left:51.7%;top:54.8%">8</span>
+      <span class="pin" style="left:69.7%;top:37.0%">9</span>
+      <span class="pin" style="left:53.0%;top:49.7%">10</span>
+      <span class="pin" style="left:53.2%;top:39.8%">11</span>
+      <span class="pin" style="left:28.0%;top:52.3%">12</span>
+      <span class="pin" style="left:31.7%;top:40.3%">13</span>
+      <span class="pin" style="left:65.0%;top:45.4%">14</span>
+      <span class="pin" style="left:50.6%;top:37.4%">15</span>
+      <div class="mapcap">Where it happened · 1 Madrid 2 Hormuz 3 Tallinn 4 Bern 5 Jerusalem 6 Karachi 7 Sagaing 8 Kinshasa 9 Beijing 10 Kordofan 11 Crete 12 Quito 13 Canaveral 14 Chittagong 15 Bologna</div>
     </div>
   </div>
 
   <div class="grid">
     <div class="card">
-      <div class="meta"><span class="num">1</span><span class="b reported">REPORTED</span> Hormuz · Middle East <span class="t">22:00 UTC</span></div>
+      <div class="meta"><span class="b reported">REPORTED</span> Strait of Hormuz <span class="t">22:00 UTC</span></div>
       <h3>Iran ‘double-taps’ tankers in Hormuz as oil climbs</h3>
       <p>Two strikes on the same hull. Not independently verified; the US says the main lanes are clear.</p>
       <div class="wm"><b>WHY IT MATTERS</b> A fifth of the world’s oil moves through the strait, so every scare is priced at the pump.</div>
       <div class="src">EnterpriseAM · Al Jazeera</div>
     </div>
     <div class="card">
-      <div class="meta"><span class="num">2</span><span class="b confirmed">CONFIRMED</span> Kyiv · Ukraine <span class="t">09:12 UTC</span></div>
+      <div class="meta"><span class="b confirmed">CONFIRMED</span> Kyiv · Eastern Europe <span class="t">09:12 UTC</span></div>
       <h3>Zelensky offers a ceasefire along the front line</h3>
       <p>Russia fired 3,500 drones, bombs and missiles in the past week, he said. Moscow has not answered.</p>
       <div class="wm"><b>WHY IT MATTERS</b> A freeze on the current line would leave the war’s map in place and the sanctions question open.</div>
       <div class="src">Kyiv Independent · Reuters</div>
     </div>
     <div class="card">
-      <div class="meta"><span class="num">3</span><span class="b official">OFFICIAL</span> Bern · Switzerland <span class="t">16:01 UTC</span></div>
+      <div class="meta"><span class="b official">OFFICIAL</span> Bern · Europe <span class="t">16:01 UTC</span></div>
       <h3>Swiss voters ease arms exports to Western partners</h3>
       <p>54.3% backed easing the rules that have blocked deliveries to Western states, in a vote that split the country over neutrality.</p>
       <div class="wm"><b>WHY IT MATTERS</b> The vote ties Swiss neutrality to its defence industry’s order book.</div>
       <div class="src">AP · swissinfo</div>
     </div>
     <div class="card">
-      <div class="meta"><span class="num">4</span><span class="b confirmed">CONFIRMED</span> Jerusalem · Gaza <span class="t">00:01 UTC</span></div>
+      <div class="meta"><span class="b confirmed">CONFIRMED</span> Jerusalem · Gaza <span class="t">00:01 UTC</span></div>
       <h3>Israel approves a pilot deployment of a stabilisation force in Gaza</h3>
       <p>Envoys say the test is disarmament. A strike the same day killed two Doctors Without Borders staff.</p>
       <div class="wm"><b>WHY IT MATTERS</b> The pilot is the first test of whether the ceasefire holds without Israeli troops inside Gaza.</div>
       <div class="src">Le Monde · Washington Post</div>
     </div>
     <div class="card">
-      <div class="meta"><span class="num">5</span><span class="b confirmed">CONFIRMED</span> Karachi · Pakistan <span class="t">04:00 UTC</span></div>
+      <div class="meta"><span class="b confirmed">CONFIRMED</span> Karachi · South Asia <span class="t">04:00 UTC</span></div>
       <h3>Karachi building collapse kills 11</h3>
       <p>A six-storey block came down before dawn in the old city, killing at least 11.</p>
       <div class="wm"><b>WHY IT MATTERS</b> Collapses are a fixture of the monsoon season in Karachi; enforcement is the missing piece.</div>
       <div class="src">Dawn · Economic Times</div>
     </div>
     <div class="card">
-      <div class="meta"><span class="num">6</span><span class="b confirmed">CONFIRMED</span> Kordofan · Sudan <span class="t">14:00 UTC</span></div>
+      <div class="meta"><span class="b confirmed">CONFIRMED</span> West Kordofan · Sudan <span class="t">14:00 UTC</span></div>
       <h3>Drone strikes kill 14 civilians in Sudan</h3>
       <p>Eight died in a car and six in a restaurant, residents said, as famine spreads and the war enters another season.</p>
       <div class="wm"><b>WHY IT MATTERS</b> Drones make the war cheap to fight and hard to attribute.</div>
       <div class="src">Sudan Tribune · AP</div>
     </div>
     <div class="card">
-      <div class="meta"><span class="num">7</span><span class="b reported">REPORTED</span> Beijing · China <span class="t">09:00 UTC</span></div>
+      <div class="meta"><span class="b reported">REPORTED</span> Beijing · East Asia <span class="t">09:00 UTC</span></div>
       <h3>Xi to host Kim Jong Un on a state visit</h3>
       <p>Seoul says a North Korea–China summit is hard to predict but desirable. No date has been announced.</p>
       <div class="wm"><b>WHY IT MATTERS</b> A state visit would show how far Pyongyang will lean on Beijing as talks stall.</div>
       <div class="src">U.S. News · Reuters</div>
     </div>
     <div class="card">
-      <div class="meta"><span class="num">8</span><span class="b official">OFFICIAL</span> Crete · Greece <span class="t">20:00 UTC</span></div>
+      <div class="meta"><span class="b official">OFFICIAL</span> Crete · Europe <span class="t">20:00 UTC</span></div>
       <h3>Crete sees 2,027 migrant arrivals in one day</h3>
       <p>2,027 in 24 hours, the most this year; about 1,700 were rescued. Greece calls it its most difficult influx.</p>
       <div class="wm"><b>WHY IT MATTERS</b> The route has moved west this year, and Crete’s small ports were not built for it.</div>
       <div class="src">Kathimerini · SCMP</div>
     </div>
     <div class="card">
-      <div class="meta"><span class="num">9</span><span class="b official">OFFICIAL</span> Canaveral · Florida <span class="t">15:47 UTC</span></div>
+      <div class="meta"><span class="b official">OFFICIAL</span> Cape Canaveral · N. America <span class="t">15:47 UTC</span></div>
       <h3>SpaceX launches a Cygnus XL cargo ship to the station</h3>
       <p>About 11,000 lb of supplies and experiments; docking is due on 1 December.</p>
       <div class="wm"><b>WHY IT MATTERS</b> Commercial resupply is the station’s supply line now; a late docking is a schedule risk.</div>
       <div class="src">NASA · SpaceX</div>
     </div>
     <div class="card">
-      <div class="meta"><span class="num">10</span><span class="b official">OFFICIAL</span> Bologna · Italy <span class="t">22:00 UTC</span></div>
+      <div class="meta"><span class="b official">OFFICIAL</span> Bologna · Europe <span class="t">22:00 UTC</span></div>
       <h3>Italy beat Spain for a fourth straight Davis Cup</h3>
       <p>2-1 in the final after Alcaraz levelled the tie; Italy’s fourth title in a row.</p>
       <div class="wm"><b>WHY IT MATTERS</b> Four in a row is a dynasty in a competition built on singles depth.</div>

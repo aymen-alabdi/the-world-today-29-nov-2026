@@ -15,62 +15,63 @@
          text-transform: uppercase; color: #6c6353; border-bottom: 1px solid #bdb4a2; padding-bottom: 3px; }
   .top b { color: #9c1a12; font-weight: 700; }
 
-  h1 { text-align: center; font-size: 50px; line-height: .96; letter-spacing: -.012em; margin-top: 5px; }
-  .deck { text-align: center; font-style: italic; font-size: 12.4px; line-height: 1.25; color: #3b342a;
-          margin: 4px auto 0; max-width: 940px; }
+  h1 { text-align: center; font-size: 52px; line-height: .95; letter-spacing: -.014em; margin-top: 4px; }
+  .deck { text-align: center; font-style: italic; font-size: 12.6px; line-height: 1.25; color: #3b342a;
+          margin: 4px auto 0; max-width: 950px; }
 
-  .ticker { display: flex; align-items: center; margin-top: 6px; padding: 3px 0;
-            border-top: 2px solid #14110c; border-bottom: 1px solid #14110c;
-            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 7.6px;
-            letter-spacing: .1em; text-transform: uppercase; color: #3b342a; }
+  .nums { display: flex; align-items: stretch; margin-top: 6px; border-top: 2px solid #14110c;
+          border-bottom: 1px solid #14110c; padding: 4px 0 5px; }
+  .nums div { flex: 1; padding: 0 9px; border-left: 1px dotted #b0a794; }
+  .nums div:first-child { border-left: 0; padding-left: 0; }
+  .nums em { display: block; font-style: normal; font-size: 18px; font-weight: 700; line-height: 1; letter-spacing: -.02em; }
+  .nums em i { font-style: normal; font-size: 10px; vertical-align: 2px; }
+  .nums span { display: block; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 6.1px;
+               letter-spacing: .08em; text-transform: uppercase; color: #4a4336; line-height: 1.35; margin-top: 2px; }
+
+  .ticker { display: flex; align-items: center; padding: 2px 0 3px; border-bottom: 2px solid #14110c;
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 7.4px;
+            letter-spacing: .09em; text-transform: uppercase; color: #3b342a; }
   .ticker .lab { background: #14110c; color: #f8f4eb; padding: 2px 6px; margin-right: 8px; font-weight: 700; letter-spacing: .16em; }
   .ticker span.it { white-space: nowrap; margin-right: 9px; }
   .ticker b { color: #9c1a12; }
 
-  .lead { display: grid; grid-template-columns: 1fr 176px 300px; gap: 12px; padding: 7px 0 8px;
+  .lead { display: grid; grid-template-columns: 1fr 340px; gap: 14px; padding: 8px 0 9px;
           border-bottom: 2px solid #14110c; }
   .kick { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 7.4px; font-weight: 700;
           letter-spacing: .2em; text-transform: uppercase; color: #9c1a12; }
-  .lead h2 { font-size: 36px; line-height: 1.0; letter-spacing: -.015em; margin: 3px 0 4px; }
-  .lead .l2 { font-size: 11px; line-height: 1.3; color: #2c261d; }
-  .lead .why { font-size: 9.8px; line-height: 1.3; color: #2c261d; margin-top: 5px; padding-top: 4px;
-               border-top: 1px dotted #b0a794; }
-  .lead .why b { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 7.2px; letter-spacing: .18em; color: #9c1a12; }
+  .lead h2 { font-size: 39px; line-height: .99; letter-spacing: -.018em; margin: 3px 0 5px; }
+  .lead .l2 { font-size: 11.4px; line-height: 1.3; color: #2c261d; max-width: 660px; }
+  .lead .why { font-size: 10px; line-height: 1.3; color: #2c261d; margin-top: 5px; padding-top: 4px;
+               border-top: 1px dotted #b0a794; max-width: 660px; }
+  .why b { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 7.2px; letter-spacing: .18em; color: #9c1a12; }
+  .srcs { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 6.1px; letter-spacing: .12em;
+          text-transform: uppercase; color: #8d8471; margin-top: 4px; }
 
+  .seat { margin-top: 8px; }
   .seat .hdr { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 6.6px; font-weight: 700;
                letter-spacing: .16em; text-transform: uppercase; color: #6c6353; margin-bottom: 3px; }
-  .seat .big { display: flex; align-items: baseline; gap: 6px; margin-bottom: 3px; }
-  .seat .big em { font-style: normal; font-size: 27px; font-weight: 700; line-height: 1; }
-  .seat .big span { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 6.4px;
-                    letter-spacing: .12em; text-transform: uppercase; color: #6c6353; line-height: 1.3; }
-  .track { position: relative; height: 15px; display: flex; border: 1px solid #14110c; }
+  .track { position: relative; height: 15px; display: flex; border: 1px solid #14110c; max-width: 660px; }
   .track .seg { height: 100%; }
   .track .rule { position: absolute; top: -3px; bottom: -3px; border-left: 1.6px dashed #14110c; }
   .track .rule b { position: absolute; top: -9px; left: -8px; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
                    font-size: 5.8px; letter-spacing: .08em; background: #f8f4eb; padding: 0 2px; }
-  .lg { display: flex; justify-content: space-between; margin-top: 3px; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-        font-size: 6.1px; letter-spacing: .06em; text-transform: uppercase; color: #4a4336; }
+  .lg { display: flex; justify-content: space-between; margin-top: 3px; max-width: 660px;
+        font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+        font-size: 6.2px; letter-spacing: .06em; text-transform: uppercase; color: #4a4336; }
 
-  .mapbox { position: relative; }
+  .mapbox { position: relative; background: #f1ecdf; }
+  .mapbox img { filter: contrast(1.06); }
   .mapbox img { display: block; width: 100%; }
-  .mapbox .pin { position: absolute; transform: translate(-50%, -50%); width: 10px; height: 10px; border-radius: 50%;
+  .mapbox .pin { position: absolute; transform: translate(-50%, -50%); width: 12px; height: 12px; border-radius: 50%;
                  background: #9c1a12; color: #fff; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-                 font-size: 5.6px; font-weight: 700; line-height: 10px; text-align: center; border: 1px solid #f8f4eb; }
+                 font-size: 7.2px; font-weight: 700; line-height: 12px; text-align: center; border: 1.5px solid #f8f4eb; }
   .mapcap { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 5.9px; letter-spacing: .09em;
             text-transform: uppercase; color: #6c6353; line-height: 1.5; margin-top: 2px; }
 
-  .nums { display: flex; align-items: stretch; border-bottom: 2px solid #14110c; padding: 4px 0 5px; }
-  .nums div { flex: 1; padding: 0 8px; border-left: 1px dotted #b0a794; }
-  .nums div:first-child { border-left: 0; padding-left: 0; }
-  .nums em { display: block; font-style: normal; font-size: 17px; font-weight: 700; line-height: 1; }
-  .nums span { display: block; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 6.2px;
-               letter-spacing: .08em; text-transform: uppercase; color: #4a4336; line-height: 1.35; margin-top: 2px; }
-
-  .grid { flex: 1; display: grid; grid-template-columns: repeat(5, 1fr); grid-template-rows: repeat(3, 1fr);
+  .grid { flex: 0 0 auto; display: grid; margin-top: 2px; grid-template-columns: repeat(5, 1fr); grid-template-rows: repeat(2, 1fr);
           border-bottom: 2px solid #14110c; }
-  .card { padding: 5px 8px 4px; border-left: 1px dotted #b0a794; border-bottom: 1px dotted #c2b9a6; overflow: hidden; }
+  .card { padding: 7px 9px 4px; border-left: 1px dotted #b0a794; overflow: hidden; display: flex; flex-direction: column; }
   .card:nth-child(5n+1) { border-left: 0; padding-left: 0; }
-  .card:nth-child(n+11) { border-bottom: 0; }
   .meta { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 6.1px; letter-spacing: .1em;
           text-transform: uppercase; color: #6c6353; line-height: 1.5; }
   .meta .t { color: #8d8471; }
@@ -79,22 +80,26 @@
   .b.confirmed { background: #1f4a6b; }
   .b.reported { background: #6b6253; }
   .b.official { background: #9c1a12; }
-  .card h3 { font-size: 12.3px; line-height: 1.12; font-weight: 700; margin-top: 2px; letter-spacing: -.005em; }
-  .card p { font-size: 8.7px; line-height: 1.26; color: #322c22; margin-top: 2px; }
-  .card .src { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 5.8px; letter-spacing: .11em;
-               text-transform: uppercase; color: #8d8471; margin-top: 2px; }
+  .card h3 { font-size: 13.4px; line-height: 1.12; font-weight: 700; margin-top: 2px; letter-spacing: -.005em; }
+  .card p { font-size: 9.1px; line-height: 1.27; color: #322c22; margin-top: 2px; }
+  .card .wm { font-size: 8.9px; line-height: 1.24; font-style: italic; color: #3a3327; margin-top: 3px; padding-top: 2px;
+              border-top: 1px dotted #c2b9a6; }
+  .card .wm b { font-style: normal; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 5.9px;
+                letter-spacing: .16em; color: #9c1a12; }
+  .card .src { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 5.7px; letter-spacing: .11em;
+               text-transform: uppercase; color: #8d8471; margin-top: auto; padding-top: 3px; }
 
-  .also { padding-top: 4px; }
+  .also { padding-top: 5px; flex: 1; }
   .also .hdr { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px solid #14110c; padding-bottom: 2px; }
   .also .hdr b { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 8.2px; letter-spacing: .17em; text-transform: uppercase; }
   .also .hdr span { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 6.4px; letter-spacing: .1em; text-transform: uppercase; color: #6c6353; }
-  .cols { column-count: 4; column-gap: 14px; column-rule: 1px dotted #c2b9a6; margin-top: 3px; }
+  .cols { column-count: 5; column-gap: 12px; column-rule: 1px dotted #c2b9a6; margin-top: 3px; }
   .cols ul { list-style: none; }
-  .cols li { font-size: 7.4px; line-height: 1.3; color: #2c261d; padding: 0 0 2.5px; break-inside: avoid; }
-  .cols li b { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 6.2px; color: #9c1a12; letter-spacing: .04em; }
-  .cols li .rg { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 6.3px; font-weight: 700;
+  .cols li { font-size: 7.9px; line-height: 1.32; color: #2c261d; padding: 0 0 2px; break-inside: avoid; }
+  .cols li b { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 6.5px; color: #9c1a12; letter-spacing: .04em; }
+  .cols li .rg { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 6.8px; font-weight: 700;
                  letter-spacing: .09em; text-transform: uppercase; color: #14110c; }
-  .cols li .s { color: #8d8471; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 6px; letter-spacing: .06em; text-transform: uppercase; }
+  .cols li .s { color: #8d8471; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 6.5px; letter-spacing: .05em; text-transform: uppercase; }
 
   .foot { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding-top: 4px;
           border-top: 1px solid #bdb4a2; margin-top: 3px;
@@ -109,42 +114,51 @@
 
   <div class="top">
     <span><b>The world in one day</b> · a front page for Sunday 29 November 2026</span>
-    <span>73 stories · 44 datelines · 68 sources · all filed sun 29 nov 2026</span>
+    <span>56 stories · 15 datelines · 58 outlets · all filed sun 29 nov 2026</span>
   </div>
 
   <h1>Sunday 29 November 2026</h1>
-  <div class="deck">Spain’s right wins a majority; Iran ‘double-taps’ tankers in Hormuz; Zelensky offers a front-line ceasefire; Italy take a fourth Davis Cup</div>
+  <div class="deck">Spain’s right wins a majority · Iran ‘double-taps’ tankers in Hormuz · Zelensky offers a front-line ceasefire · Italy take a fourth Davis Cup</div>
+
+  <div class="nums">
+    <div><em>186<i> of 350</i></em><span>seats for PP + Vox, 176 needed</span></div>
+    <div><em>73.8%</em><span>turnout, up seven points on 2023</span></div>
+    <div><em>54.3%</em><span>Swiss vote to ease arms exports</span></div>
+    <div><em>3,500</em><span>drones, bombs and missiles at Ukraine in a week</span></div>
+    <div><em>2,027</em><span>arrivals on Crete in 24 hours</span></div>
+    <div><em>$52m</em><span>raised by a UAE fintech in one round</span></div>
+  </div>
 
   <div class="ticker">
-    <span class="lab">Sunday in UTC</span>
+    <span class="lab">24h in UTC</span>
+    <span class="it"><b>00:01</b> Gaza force approved</span>
     <span class="it"><b>03:33</b> Estonia shuts crossings</span>
     <span class="it"><b>09:12</b> Zelensky’s offer</span>
     <span class="it"><b>15:47</b> Cygnus launch</span>
     <span class="it"><b>16:01</b> Swiss result</span>
     <span class="it"><b>20:00</b> Crete arrivals</span>
-    <span class="it"><b>22:00</b> Qatar GP</span>
-    <span class="it"><b>22:00</b> Davis Cup final</span>
+    <span class="it"><b>22:00</b> Qatar GP · Davis Cup</span>
     <span class="it"><b>23:14</b> PP 134 · Vox 52</span>
   </div>
 
   <div class="lead">
     <div>
-      <div class="kick">Spain · General election</div>
+      <div class="kick">Madrid · General election</div>
       <h2>Spain’s right wins 186 of 350 seats; Sánchez concedes</h2>
       <div class="l2">Feijóo’s PP took 134 seats and Vox 52 — 186 in congress, ten above the 176-seat line — ending Pedro Sánchez’s eight years in office. Turnout rose to 73.8%, up seven points on 2023, and Vox had its best night yet.</div>
       <div class="why"><b>WHY IT MATTERS</b> — Feijóo needs Vox for every budget, and the PP’s best result since 2011 comes with a far-right partner it spent a decade refusing.</div>
-    </div>
-    <div class="seat">
-      <div class="hdr">Seats in congress · 350</div>
-      <div class="big"><em>186</em><span>PP + Vox<br>majority is 176</span></div>
-      <div class="track">
-        <div class="seg" style="width:38.29%;background:#1f4a6b"></div>
-        <div class="seg" style="width:14.86%;background:#9c1a12"></div>
-        <div class="seg" style="width:33.14%;background:#b08c2e"></div>
-        <div class="seg" style="width:13.71%;background:#ded6c5"></div>
-        <div class="rule" style="left:50.29%"><b>176</b></div>
+      <div class="srcs">Interior ministry · El País · DW · Guardian</div>
+      <div class="seat">
+        <div class="hdr">Seats in congress · 350</div>
+        <div class="track">
+          <div class="seg" style="width:38.29%;background:#1f4a6b"></div>
+          <div class="seg" style="width:14.86%;background:#9c1a12"></div>
+          <div class="seg" style="width:33.14%;background:#b08c2e"></div>
+          <div class="seg" style="width:13.71%;background:#ded6c5"></div>
+          <div class="rule" style="left:50.29%"><b>176</b></div>
+        </div>
+        <div class="lg"><span>PP 134</span><span>Vox 52</span><span>PSOE 116</span><span>Others 48</span></div>
       </div>
-      <div class="lg"><span>PP 134</span><span>Vox 52</span><span>PSOE 116</span><span>Oth 48</span></div>
     </div>
     <div class="mapbox">
       <img src="world.png" alt="world map">
@@ -167,169 +181,128 @@
     </div>
   </div>
 
-  <div class="nums">
-    <div><em>186</em><span>seats for PP + Vox, of 350</span></div>
-    <div><em>73.8%</em><span>turnout, up seven points on 2023</span></div>
-    <div><em>3,500</em><span>drones, bombs and missiles at Ukraine in a week</span></div>
-    <div><em>2,027</em><span>arrivals on Crete in 24 hours</span></div>
-    <div><em>14</em><span>civilians killed in West Kordofan</span></div>
-    <div><em>$52m</em><span>raised by a UAE fintech in one round</span></div>
-  </div>
-
   <div class="grid">
     <div class="card">
-      <div class="meta"><span class="b reported">REPORTED</span> Middle East · Strait of Hormuz <span class="t">22:00 UTC</span></div>
+      <div class="meta"><span class="b reported">REPORTED</span> Strait of Hormuz <span class="t">22:00 UTC</span></div>
       <h3>Iran ‘double-taps’ tankers in Hormuz as oil climbs</h3>
       <p>Two strikes on the same hull. Not independently verified; the US says the main lanes are clear.</p>
-      <div class="src">EnterpriseAM</div>
+      <div class="wm"><b>WHY IT MATTERS</b> A fifth of the world’s oil moves through the strait, so every scare is priced at the pump.</div>
+      <div class="src">EnterpriseAM · Al Jazeera</div>
     </div>
     <div class="card">
-      <div class="meta"><span class="b confirmed">CONFIRMED</span> Eastern Europe · Kyiv <span class="t">09:12 UTC</span></div>
+      <div class="meta"><span class="b confirmed">CONFIRMED</span> Kyiv · Eastern Europe <span class="t">09:12 UTC</span></div>
       <h3>Zelensky offers a ceasefire along the front line</h3>
       <p>Russia fired 3,500 drones, bombs and missiles in the past week, he said. Moscow has not answered.</p>
-      <div class="src">Kyiv Independent</div>
+      <div class="wm"><b>WHY IT MATTERS</b> A freeze on the current line would leave the war’s map in place and the sanctions question open.</div>
+      <div class="src">Kyiv Independent · Reuters</div>
     </div>
     <div class="card">
-      <div class="meta"><span class="b official">OFFICIAL</span> Eastern Europe · Tallinn <span class="t">03:33 UTC</span></div>
-      <h3>Estonia to shut three road crossings with Russia</h3>
-      <p>Traffic will divert to a single checkpoint from Monday.</p>
-      <div class="src">Latin Times</div>
-    </div>
-    <div class="card">
-      <div class="meta"><span class="b official">OFFICIAL</span> Europe · Bern <span class="t">16:01 UTC</span></div>
+      <div class="meta"><span class="b official">OFFICIAL</span> Bern · Europe <span class="t">16:01 UTC</span></div>
       <h3>Swiss voters ease arms exports to Western partners</h3>
       <p>54.3% backed easing the rules that have blocked deliveries to Western states, in a vote that split the country over neutrality.</p>
-      <div class="src">AP</div>
+      <div class="wm"><b>WHY IT MATTERS</b> The vote ties Swiss neutrality to its defence industry’s order book.</div>
+      <div class="src">AP · swissinfo</div>
     </div>
     <div class="card">
-      <div class="meta"><span class="b confirmed">CONFIRMED</span> Middle East · Jerusalem <span class="t">00:01 UTC</span></div>
+      <div class="meta"><span class="b confirmed">CONFIRMED</span> Jerusalem · Gaza <span class="t">00:01 UTC</span></div>
       <h3>Israel approves a pilot deployment of a stabilisation force in Gaza</h3>
       <p>Envoys say the test is disarmament. A strike the same day killed two Doctors Without Borders staff.</p>
-      <div class="src">Le Monde</div>
+      <div class="wm"><b>WHY IT MATTERS</b> The pilot is the first test of whether the ceasefire holds without Israeli troops inside Gaza.</div>
+      <div class="src">Le Monde · Washington Post</div>
     </div>
     <div class="card">
-      <div class="meta"><span class="b confirmed">CONFIRMED</span> South Asia · Karachi <span class="t">04:00 UTC</span></div>
+      <div class="meta"><span class="b confirmed">CONFIRMED</span> Karachi · South Asia <span class="t">04:00 UTC</span></div>
       <h3>Karachi building collapse kills 11</h3>
       <p>A six-storey block came down before dawn in the old city, killing at least 11.</p>
-      <div class="src">Dawn</div>
+      <div class="wm"><b>WHY IT MATTERS</b> Collapses are a fixture of the monsoon season in Karachi; enforcement is the missing piece.</div>
+      <div class="src">Dawn · Economic Times</div>
     </div>
     <div class="card">
-      <div class="meta"><span class="b reported">REPORTED</span> South-East Asia · Sagaing <span class="t">01:46 UTC</span></div>
-      <h3>Airstrikes on a wedding kill at least 30</h3>
-      <p>Opposition groups put the toll above 70. The junta has not commented.</p>
-      <div class="src">The Irrawaddy</div>
-    </div>
-    <div class="card">
-      <div class="meta"><span class="b official">OFFICIAL</span> Africa · Kinshasa <span class="t">21:45 UTC</span></div>
-      <h3>Congo’s cobalt export ban starts on Monday</h3>
-      <p>Kinshasa wants processing at home. Copper exports topped a million tonnes in a single quarter.</p>
-      <div class="src">Benzinga</div>
-    </div>
-    <div class="card">
-      <div class="meta"><span class="b reported">REPORTED</span> East Asia · Beijing <span class="t">09:00 UTC</span></div>
-      <h3>Xi to host Kim Jong Un on a state visit</h3>
-      <p>Seoul says a North Korea–China summit is hard to predict but desirable. No date has been announced.</p>
-      <div class="src">U.S. News</div>
-    </div>
-    <div class="card">
-      <div class="meta"><span class="b confirmed">CONFIRMED</span> North Africa · West Kordofan <span class="t">14:00 UTC</span></div>
+      <div class="meta"><span class="b confirmed">CONFIRMED</span> West Kordofan · Sudan <span class="t">14:00 UTC</span></div>
       <h3>Drone strikes kill 14 civilians in Sudan</h3>
       <p>Eight died in a car and six in a restaurant, residents said, as famine spreads and the war enters another season.</p>
-      <div class="src">Sudan Tribune</div>
+      <div class="wm"><b>WHY IT MATTERS</b> Drones make the war cheap to fight and hard to attribute.</div>
+      <div class="src">Sudan Tribune · AP</div>
     </div>
     <div class="card">
-      <div class="meta"><span class="b official">OFFICIAL</span> Europe · Crete <span class="t">20:00 UTC</span></div>
+      <div class="meta"><span class="b reported">REPORTED</span> Beijing · East Asia <span class="t">09:00 UTC</span></div>
+      <h3>Xi to host Kim Jong Un on a state visit</h3>
+      <p>Seoul says a North Korea–China summit is hard to predict but desirable. No date has been announced.</p>
+      <div class="wm"><b>WHY IT MATTERS</b> A state visit would show how far Pyongyang will lean on Beijing as talks stall.</div>
+      <div class="src">U.S. News · Reuters</div>
+    </div>
+    <div class="card">
+      <div class="meta"><span class="b official">OFFICIAL</span> Crete · Europe <span class="t">20:00 UTC</span></div>
       <h3>Crete sees 2,027 migrant arrivals in one day</h3>
       <p>2,027 in 24 hours, the most this year; about 1,700 were rescued. Greece calls it its most difficult influx.</p>
-      <div class="src">Kathimerini</div>
+      <div class="wm"><b>WHY IT MATTERS</b> The route has moved west this year, and Crete’s small ports were not built for it.</div>
+      <div class="src">Kathimerini · SCMP</div>
     </div>
     <div class="card">
-      <div class="meta"><span class="b confirmed">CONFIRMED</span> Latin America · Quito <span class="t">22:00 UTC</span></div>
-      <h3>Ecuador votes early for mayor; Muñoz leads</h3>
-      <p>39.9% for Pabel Muñoz with 79% of tallies counted, in a vote held ahead of the national calendar.</p>
-      <div class="src">Primicias</div>
-    </div>
-    <div class="card">
-      <div class="meta"><span class="b official">OFFICIAL</span> North America · Cape Canaveral <span class="t">15:47 UTC</span></div>
+      <div class="meta"><span class="b official">OFFICIAL</span> Cape Canaveral · N. America <span class="t">15:47 UTC</span></div>
       <h3>SpaceX launches a Cygnus XL cargo ship to the station</h3>
       <p>About 11,000 lb of supplies and experiments; docking is due on 1 December.</p>
-      <div class="src">NASA</div>
+      <div class="wm"><b>WHY IT MATTERS</b> Commercial resupply is the station’s supply line now; a late docking is a schedule risk.</div>
+      <div class="src">NASA · SpaceX</div>
     </div>
     <div class="card">
-      <div class="meta"><span class="b confirmed">CONFIRMED</span> South Asia · Chittagong <span class="t">02:21 UTC</span></div>
-      <h3>Lockdown clashes kill two in Bangladesh</h3>
-      <p>Hasina’s return from exile set off a day of arson and strikes; the Awami League called a two-day shutdown.</p>
-      <div class="src">Dhaka Tribune</div>
-    </div>
-    <div class="card">
-      <div class="meta"><span class="b official">OFFICIAL</span> Europe · Bologna <span class="t">22:00 UTC</span></div>
+      <div class="meta"><span class="b official">OFFICIAL</span> Bologna · Europe <span class="t">22:00 UTC</span></div>
       <h3>Italy beat Spain for a fourth straight Davis Cup</h3>
       <p>2-1 in the final after Alcaraz levelled the tie; Italy’s fourth title in a row.</p>
-      <div class="src">Tennis Now</div>
+      <div class="wm"><b>WHY IT MATTERS</b> Four in a row is a dynasty in a competition built on singles depth.</div>
+      <div class="src">Tennis Now · ITF</div>
     </div>
   </div>
 
   <div class="also">
     <div class="hdr"><b>Also on Sunday 29 November</b><span>each with the outlet that filed it</span></div>
     <div class="cols"><ul>
-      <li><b>16</b> <span class="rg">United States:</span> Los Angeles quake aborts a flight’s landing at LAX <span class="s">(BBC)</span></li>
-      <li><b>17</b> <span class="rg">United States:</span> Six Trump cabinet members face scrutiny as Democrats take the House <span class="s">(The Hill)</span></li>
-      <li><b>18</b> <span class="rg">United States:</span> Trump calls Modi a ‘great man’ and praises India’s economy <span class="s">(The Hindu)</span></li>
-      <li><b>19</b> <span class="rg">United States:</span> A Republican says Trump’s Nvidia intervention was improper <span class="s">(ABC)</span></li>
-      <li><b>20</b> <span class="rg">Britain:</span> The national supercomputer is shut down after a funding cut <span class="s">(Telegraph)</span></li>
-      <li><b>21</b> <span class="rg">Britain:</span> Net migration is at its lowest for decades <span class="s">(The Observer)</span></li>
-      <li><b>22</b> <span class="rg">Britain:</span> A border-system glitch could spoil holidays in Europe <span class="s">(Ynetnews)</span></li>
-      <li><b>23</b> <span class="rg">Russia:</span> Moscow says it downed 1,070 drones in a week <span class="s">(MoD)</span></li>
-      <li><b>24</b> <span class="rg">Poland:</span> Warsaw says it will send troops to the Baltics if Russia attacks <span class="s">(Balkanweb)</span></li>
-      <li><b>25</b> <span class="rg">Germany:</span> Berlin warns the war could spread to the Baltic <span class="s">(Laodong)</span></li>
-      <li><b>26</b> <span class="rg">Germany:</span> A teenager dies in a water-slide accident <span class="s">(SCMP)</span></li>
-      <li><b>27</b> <span class="rg">Moldova:</span> Gagauzia elects a leader open to EU accession <span class="s">(Kyiv Independent)</span></li>
-      <li><b>28</b> <span class="rg">Turkey:</span> Trump says he will consider F-35s and lifting sanctions <span class="s">(ABC)</span></li>
-      <li><b>29</b> <span class="rg">Iran:</span> The rial nears 3 million to the dollar as families struggle <span class="s">(Iran International)</span></li>
-      <li><b>30</b> <span class="rg">Iran:</span> A report says Tehran used Starlink to direct drones; SpaceX denies it <span class="s">(Fortune)</span></li>
-      <li><b>31</b> <span class="rg">Pakistan:</span> Troops to go to Saudi Arabia after Houthi attacks <span class="s">(Seymour Tribune)</span></li>
-      <li><b>32</b> <span class="rg">Pakistan:</span> Gunmen kill 11 coal miners in Balochistan <span class="s">(Dawn)</span></li>
-      <li><b>33</b> <span class="rg">Israel:</span> Forces enter a UN training centre in East Jerusalem again <span class="s">(UNRWA)</span></li>
-      <li><b>34</b> <span class="rg">Lebanon:</span> Israel strikes a Hezbollah Radwan Force camp <span class="s">(The Defense Post)</span></li>
-      <li><b>35</b> <span class="rg">Syria:</span> Damascus explores climate-resilient farming and water use <span class="s">(Arab News)</span></li>
-      <li><b>36</b> <span class="rg">China:</span> A rocket puts four satellites in orbit <span class="s">(Xinhua)</span></li>
-      <li><b>37</b> <span class="rg">Japan:</span> Tokyo presses Myanmar over arsenic in mine runoff <span class="s">(Japan Today)</span></li>
-      <li><b>38</b> <span class="rg">Philippines:</span> Manila hunts for workers tricked into Russia’s army <span class="s">(Japan Times)</span></li>
-      <li><b>39</b> <span class="rg">South Korea:</span> The US Army deactivates its permanent Apache squadron <span class="s">(Stars and Stripes)</span></li>
-      <li><b>40</b> <span class="rg">India:</span> New Zealand lead by 243 in the second Test <span class="s">(Cricbuzz)</span></li>
-      <li><b>41</b> <span class="rg">Australia:</span> Labor is wiped out in the Victoria state election <span class="s">(Al Jazeera)</span></li>
-      <li><b>42</b> <span class="rg">Australia:</span> Artemis win the SailGP title in their debut season <span class="s">(SailGP)</span></li>
-      <li><b>43</b> <span class="rg">New Zealand:</span> Luxon holds coalition talks after the count <span class="s">(Reuters)</span></li>
-      <li><b>44</b> <span class="rg">Kenya:</span> An eCitizen hack puts 32 million people at risk of extortion <span class="s">(Business Daily)</span></li>
-      <li><b>45</b> <span class="rg">Kenya:</span> Chinese solar-cell imports reach $576m <span class="s">(Energetica)</span></li>
-      <li><b>46</b> <span class="rg">South Sudan:</span> 80,000 flee to Akobo as fighting spreads <span class="s">(Eye Radio)</span></li>
-      <li><b>47</b> <span class="rg">Somalia:</span> The AU backs a security transition to end-2027 <span class="s">(Hiiraan Online)</span></li>
-      <li><b>48</b> <span class="rg">Egypt:</span> The cabinet holds a minute’s silence for Warraq fire victims <span class="s">(Egypt Today)</span></li>
-      <li><b>49</b> <span class="rg">Egypt:</span> A cemetery with gold artifacts is unearthed in the north <span class="s">(JPost)</span></li>
-      <li><b>50</b> <span class="rg">UAE:</span> Fintech Ziina raises $52m in a Silicon Valley-led round <span class="s">(Semafor)</span></li>
-      <li><b>51</b> <span class="rg">Mexico:</span> Talks continue to cut US steel tariffs <span class="s">(SteelRadar)</span></li>
-      <li><b>52</b> <span class="rg">Mexico:</span> Tariffs squeeze North American automakers as Chinese rivals gain <span class="s">(FreightWaves)</span></li>
-      <li><b>53</b> <span class="rg">Brazil:</span> Police arrest the former chief of Banco Master <span class="s">(SRN)</span></li>
-      <li><b>54</b> <span class="rg">Brazil:</span> The data regulator lists 17 platform practices that draw its harshest fines <span class="s">(PPC Land)</span></li>
-      <li><b>55</b> <span class="rg">Argentina:</span> Buenos Aires challenges UK-Israel drilling in the Falklands <span class="s">(JPost)</span></li>
-      <li><b>56</b> <span class="rg">Canada:</span> The Supreme Court upholds Quebec’s ban on religious symbols <span class="s">(Ynetnews)</span></li>
-      <li><b>57</b> <span class="rg">Canada:</span> A storm to bring 100 km/h winds to Atlantic Canada <span class="s">(The Weather Network)</span></li>
-      <li><b>58</b> <span class="rg">Canada:</span> 84 arrested at a Toronto event run by a listed group <span class="s">(CBC)</span></li>
-      <li><b>59</b> <span class="rg">Sport:</span> Antonelli wins Qatar, his tenth victory of the season <span class="s">(Formula 1)</span></li>
-      <li><b>60</b> <span class="rg">Sport:</span> Dos Santos and Russell named World Athletes of the Year <span class="s">(World Athletics)</span></li>
-      <li><b>61</b> <span class="rg">Sport:</span> Argentina beat Scotland 34-26 at Twickenham <span class="s">(Americas Rugby)</span></li>
-      <li><b>62</b> <span class="rg">Sport:</span> France beat South Africa to take the Nations Championship <span class="s">(Planet Rugby)</span></li>
-      <li><b>63</b> <span class="rg">Sport:</span> Lebanon qualify for the basketball World Cup <span class="s">(FIBA)</span></li>
-      <li><b>64</b> <span class="rg">Sport:</span> Ilia Malinin puts his quintuple jump on ice for now <span class="s">(Olympics)</span></li>
-      <li><b>65</b> <span class="rg">Sport:</span> Larson is taken out of the Turkey Night Grand Prix <span class="s">(RacingNews)</span></li>
-      <li><b>66</b> <span class="rg">Obituary:</span> Beach Boys co-founder Mike Love dies at 85 <span class="s">(France 24)</span></li>
-      <li><b>67</b> <span class="rg">Wrestling:</span> Rey Mysterio announces his retirement <span class="s">(FOX 5)</span></li>
-      <li><b>68</b> <span class="rg">Space:</span> Russia may launch a nuclear-armed satellite by year-end <span class="s">(Israel Defense)</span></li>
-      <li><b>69</b> <span class="rg">OPEC+:</span> Seven members skip any 2027 quota after the meeting <span class="s">(Daily Sabah)</span></li>
-      <li><b>70</b> <span class="rg">Markets:</span> World stocks advance after Wall Street’s recovery <span class="s">(KTVN)</span></li>
-      <li><b>71</b> <span class="rg">Markets:</span> EU inflation accelerates as energy costs rise <span class="s">(AzerNews)</span></li>
-      <li><b>72</b> <span class="rg">Media:</span> A fake Guardian front page on Abiy and the UAE circulates <span class="s">(MultiFactCheck)</span></li>
-      <li><b>73</b> <span class="rg">Odd:</span> A New York turkey gets a last-minute pardon <span class="s">(amNewYork)</span></li>
+      <li><b>11</b> <span class="rg">Estonia:</span> three road crossings with Russia to shut from Monday <span class="s">(Latin Times)</span></li>
+      <li><b>12</b> <span class="rg">Moldova:</span> Gagauzia elects a leader open to EU accession <span class="s">(Kyiv Ind.)</span></li>
+      <li><b>13</b> <span class="rg">Poland:</span> Warsaw says it will send troops to the Baltics if Russia attacks <span class="s">(Balkanweb)</span></li>
+      <li><b>14</b> <span class="rg">Germany:</span> Berlin warns the war could spread to the Baltic <span class="s">(Laodong)</span></li>
+      <li><b>15</b> <span class="rg">Russia:</span> Moscow says it downed 1,070 drones in a week <span class="s">(MoD)</span></li>
+      <li><b>16</b> <span class="rg">Britain:</span> national supercomputer shut down after a funding cut <span class="s">(Telegraph)</span></li>
+      <li><b>17</b> <span class="rg">Britain:</span> net migration at its lowest for decades <span class="s">(Observer)</span></li>
+      <li><b>18</b> <span class="rg">Turkey:</span> Trump says he will consider F-35s and lifting sanctions <span class="s">(ABC)</span></li>
+      <li><b>19</b> <span class="rg">Iran:</span> the rial nears 3 million to the dollar <span class="s">(Iran Intl.)</span></li>
+      <li><b>20</b> <span class="rg">Iran:</span> report says Tehran used Starlink to direct drones; SpaceX denies it <span class="s">(Fortune)</span></li>
+      <li><b>21</b> <span class="rg">Pakistan:</span> troops to go to Saudi Arabia after Houthi attacks <span class="s">(Seymour Trib.)</span></li>
+      <li><b>22</b> <span class="rg">Pakistan:</span> gunmen kill 11 coal miners in Balochistan <span class="s">(Dawn)</span></li>
+      <li><b>23</b> <span class="rg">Israel:</span> forces enter a UN training centre in East Jerusalem again <span class="s">(UNRWA)</span></li>
+      <li><b>24</b> <span class="rg">Lebanon:</span> Israel strikes a Hezbollah Radwan Force camp <span class="s">(Defense Post)</span></li>
+      <li><b>25</b> <span class="rg">Syria:</span> Damascus explores climate-resilient farming <span class="s">(Arab News)</span></li>
+      <li><b>26</b> <span class="rg">China:</span> a rocket puts four satellites in orbit <span class="s">(Xinhua)</span></li>
+      <li><b>27</b> <span class="rg">Japan:</span> Tokyo presses Myanmar over arsenic in mine runoff <span class="s">(Japan Today)</span></li>
+      <li><b>28</b> <span class="rg">Philippines:</span> Manila hunts workers tricked into Russia’s army <span class="s">(Japan Times)</span></li>
+      <li><b>29</b> <span class="rg">South Korea:</span> US Army deactivates its permanent Apache squadron <span class="s">(Stars &amp; Stripes)</span></li>
+      <li><b>30</b> <span class="rg">India:</span> New Zealand lead by 243 in the second Test <span class="s">(Cricbuzz)</span></li>
+      <li><b>31</b> <span class="rg">Bangladesh:</span> lockdown clashes kill two as Hasina returns <span class="s">(Dhaka Trib.)</span></li>
+      <li><b>32</b> <span class="rg">Myanmar:</span> airstrikes on a wedding kill at least 30 <span class="s">(Irrawaddy)</span></li>
+      <li><b>33</b> <span class="rg">Australia:</span> Labor wiped out in the Victoria state election <span class="s">(Al Jazeera)</span></li>
+      <li><b>34</b> <span class="rg">Australia:</span> Artemis win the SailGP title in their debut season <span class="s">(SailGP)</span></li>
+      <li><b>35</b> <span class="rg">New Zealand:</span> Luxon holds coalition talks after the count <span class="s">(Reuters)</span></li>
+      <li><b>36</b> <span class="rg">Kenya:</span> eCitizen hack puts 32 million at risk of extortion <span class="s">(Business Daily)</span></li>
+      <li><b>37</b> <span class="rg">South Sudan:</span> 80,000 flee to Akobo as fighting spreads <span class="s">(Eye Radio)</span></li>
+      <li><b>38</b> <span class="rg">Somalia:</span> AU backs a security transition to end-2027 <span class="s">(Hiiraan)</span></li>
+      <li><b>39</b> <span class="rg">Congo:</span> cobalt export ban starts on Monday <span class="s">(Benzinga)</span></li>
+      <li><b>40</b> <span class="rg">Egypt:</span> cabinet holds a minute’s silence for Warraq fire victims <span class="s">(Egypt Today)</span></li>
+      <li><b>41</b> <span class="rg">Egypt:</span> a cemetery with gold artifacts unearthed in the north <span class="s">(JPost)</span></li>
+      <li><b>42</b> <span class="rg">UAE:</span> fintech Ziina raises $52m in a Silicon Valley-led round <span class="s">(Semafor)</span></li>
+      <li><b>43</b> <span class="rg">Mexico:</span> talks continue to cut US steel tariffs <span class="s">(SteelRadar)</span></li>
+      <li><b>44</b> <span class="rg">Brazil:</span> police arrest the former chief of Banco Master <span class="s">(SRN)</span></li>
+      <li><b>45</b> <span class="rg">Argentina:</span> Buenos Aires challenges UK-Israel drilling in the Falklands <span class="s">(JPost)</span></li>
+      <li><b>46</b> <span class="rg">Canada:</span> Supreme Court upholds Quebec’s ban on religious symbols <span class="s">(Ynetnews)</span></li>
+      <li><b>47</b> <span class="rg">Canada:</span> storm to bring 100 km/h winds to Atlantic Canada <span class="s">(TWN)</span></li>
+      <li><b>48</b> <span class="rg">US:</span> Los Angeles quake aborts a flight’s landing at LAX <span class="s">(BBC)</span></li>
+      <li><b>49</b> <span class="rg">US:</span> six Trump cabinet members face scrutiny as Democrats take the House <span class="s">(The Hill)</span></li>
+      <li><b>50</b> <span class="rg">US:</span> Trump calls Modi a ‘great man’ and praises India’s economy <span class="s">(The Hindu)</span></li>
+      <li><b>51</b> <span class="rg">Ecuador:</span> early mayoral vote; Muñoz leads with 39.9% <span class="s">(Primicias)</span></li>
+      <li><b>52</b> <span class="rg">Sport:</span> Antonelli wins Qatar, his tenth victory of the season <span class="s">(F1)</span></li>
+      <li><b>53</b> <span class="rg">Sport:</span> Dos Santos and Russell named World Athletes of the Year <span class="s">(World Athletics)</span></li>
+      <li><b>54</b> <span class="rg">Sport:</span> Argentina beat Scotland 34-26 at Twickenham <span class="s">(Americas Rugby)</span></li>
+      <li><b>55</b> <span class="rg">Obituary:</span> Beach Boys co-founder Mike Love dies at 85 <span class="s">(France 24)</span></li>
+      <li><b>56</b> <span class="rg">Space:</span> Russia may launch a nuclear-armed satellite by year-end <span class="s">(Israel Def.)</span></li>
     </ul></div>
   </div>
 
